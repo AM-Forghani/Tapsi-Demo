@@ -1,0 +1,18 @@
+@font-face {
+    font-family: sans-serif;
+    font-weight: 400;
+    font-stye: normal;
+    src: url(/assets/fonts/Mj_Serif_0.ttf);
+}
+
+@font-face {
+    font-family: sans-serif;
+    font-weight: 700;
+    font-stye: normal;
+    src: url(/assets/fonts/Mj_Serif_0.ttf);
+}
+
+body,
+button {
+    font-family: "sans-serif";
+}
